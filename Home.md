@@ -1,4 +1,4 @@
-![Beautiful flower boquet](pexels-secret-garden-333350-931162.jpg)
+[Beautiful flower image](OIP.jpg)
 
 |Information type | Description |
 --- | --- |
