@@ -1,4 +1,4 @@
-[Beautiful flower image](OIP.jpg)
+![OIP](https://github.com/AgNEEva/LearnGitHub/assets/173669248/d3b1d751-3a90-4cc8-be05-6e1febc2ec28)
 
 |Information type | Description |
 --- | --- |
