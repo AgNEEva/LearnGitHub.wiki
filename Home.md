@@ -19,4 +19,6 @@ Welcome to the LearnGitHub wiki!
 
 [b.agniva3@gmail.com](mailto:b.agniva3@gmail.com)
 
-
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=EF6fqnnl3Uk
+" target="_blank"><img src="http://img.youtube.com/vi/EF6fqnnl3Uk/thumbnail.png" 
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
